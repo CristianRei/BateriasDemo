@@ -1,1 +1,0 @@
-var e={pagina:`_pagina_15kwh_1`,cabeza:`_cabeza_15kwh_2`,enlaces:`_enlaces_15kwh_3`,saldo:`_saldo_15kwh_6`,numero:`_numero_15kwh_7`,cuerpo:`_cuerpo_15kwh_8`,lista:`_lista_15kwh_10`,autos:`_autos_15kwh_10`,historial:`_historial_15kwh_15`,dibujo:`_dibujo_15kwh_20`,nada:`_nada_15kwh_23`,legal:`_legal_15kwh_28`};export{e as t};

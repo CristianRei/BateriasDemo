@@ -1,1 +1,0 @@
-import{en as e}from"./index-DBgVK_Of.js";function t(){e(`/admin/baterias`)}export{t as default};

@@ -1,0 +1,1 @@
+import{en as e}from"./index-l6LyYVvZ.js";function t(){e(`/admin/baterias`)}export{t as default};

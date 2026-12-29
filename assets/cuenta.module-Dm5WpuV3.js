@@ -1,0 +1,1 @@
+var e={pagina:`_pagina_41viq_1`,cabeza:`_cabeza_41viq_2`,enlaces:`_enlaces_41viq_3`,saldo:`_saldo_41viq_6`,numero:`_numero_41viq_7`,cuerpo:`_cuerpo_41viq_8`,lista:`_lista_41viq_10`,autos:`_autos_41viq_10`,historial:`_historial_41viq_15`,dibujo:`_dibujo_41viq_20`,nada:`_nada_41viq_23`,legal:`_legal_41viq_28`};export{e as t};
