@@ -1,1 +1,0 @@
-import{un as e}from"./index-DJNHHmXy.js";function t(){e(`/admin/baterias`)}export{t as default};
