@@ -1,1 +1,0 @@
-import{ln as e}from"./index-CmPIvT3d.js";function t(){e(`/admin/baterias`)}export{t as default};

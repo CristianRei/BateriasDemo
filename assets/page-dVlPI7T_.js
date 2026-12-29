@@ -1,0 +1,1 @@
+import{un as e}from"./index-CUkaW43Z.js";function t(){e(`/admin/baterias`)}export{t as default};
